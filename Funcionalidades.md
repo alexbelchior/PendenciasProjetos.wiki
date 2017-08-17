@@ -1,5 +1,3 @@
-# Funcionalidades
-
 * Dashboard
 * Manter Projetos
 * Manter Pendências
