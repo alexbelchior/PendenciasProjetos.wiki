@@ -4,4 +4,4 @@
 * Manter Status
 * Manter Complexidade
 * Manter Verticais
-* Diário de bordo
+* Diário de Bordo
